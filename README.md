@@ -1,5 +1,4 @@
 # Kvantum-themes
-• My collection
 
 ```
 mkdir -p ~/.config/Kvantum
